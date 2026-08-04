@@ -1,0 +1,26 @@
+{
+  "name": "day-3-project",
+  "version": "0.1.0",
+  "description": "A starter Node.js project scaffolded in Day 3 workspace.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "dependencies": {
+    "busboy": "^1.1.0",
+    "form-data": "^4.0.6",
+    "mammoth": "^1.8.0",
+    "pdf-parse": "^1.0.0",
+    "pg": "^8.2.0"
+  }
+}
